@@ -60,15 +60,15 @@ label.fr = "Page Sciences Po"
 url.en = "https://www.sciencespo.fr/cris/en/directory/aussant-abel/"
 url.fr = "https://www.sciencespo.fr/cris/fr/annuaire/aussant-abel/"
 
-# [[profiles]]
-# label.en = "Google Scholar"
-# label.fr = "Google Scholar"
-# url = "https://scholar.google.com/citations?user=…"
+[[profiles]]
+label.en = "Google Scholar"
+label.fr = "Google Scholar"
+url = "https://scholar.google.com/citations?user=cABTCyoAAAAJ"
 
-# [[profiles]]
-# label.en = "ORCID"
-# label.fr = "ORCID"
-# url = "https://orcid.org/0000-0000-0000-0000"
+[[profiles]]
+label.en = "ORCID"
+label.fr = "ORCID"
+url = "https://orcid.org/0009-0001-9606-5751"
 
 # [[profiles]]
 # label.en = "Bluesky"
