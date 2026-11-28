@@ -1,0 +1,118 @@
+# ─────────────────────────────────────────────────────────────────────
+#  English texts
+#
+#  Mise en forme possible dans tous les textes :
+#    *italique*   **gras**   [texte du lien](https://adresse)
+#  Une ligne vide sépare deux paragraphes.
+# ─────────────────────────────────────────────────────────────────────
+
+[nav]
+home = "About"
+research = "Research"
+teaching = "Teaching"
+cv = "CV"
+
+[ui]
+skip = "Skip to content"
+other_language = "Français"
+portrait_alt = "Portrait of Abel Aussant"
+updated = "Last updated"
+abstract = "Abstract"
+with = "with"
+working_paper = "Working paper"
+report = "Report"
+not_found_title = "Page not found"
+not_found_text = "This page does not exist, or no longer does."
+not_found_link = "Back to the home page"
+
+
+# ── About (home page) ────────────────────────────────────────────────
+
+[home]
+# Titre de l'onglet et des résultats Google : le nom en premier.
+title = "Abel Aussant – Sociologist, Sciences Po (CRIS) & CREST"
+description = "Abel Aussant, sociologist, PhD candidate at Sciences Po (CRIS) and CREST. Research on cultural practices in the digital age: streaming, parenting, pass Culture."
+
+role = "PhD candidate in sociology"
+# Une ligne par laboratoire : nom complet (sigle), école.
+role_where = [
+  "Centre for Research on Social Inequalities (CRIS), Sciences Po",
+  "Center for Research in Economics and Statistics (CREST), ENSAE",
+]
+
+# Phrase d'ouverture, en plus grand.
+lead = "I am a PhD candidate in sociology at CRIS (Sciences Po) and CREST (ENSAE), and a teaching fellow (ATER) in the Department of Sociology at Sorbonne Université."
+
+bio = """
+My research focuses on the reproduction of cultural inequalities in the digital age. I seek to understand how these inequalities persist in the context of the spread of digital technologies. I have approached this question through several case studies: the effect of streaming platforms on the diversity of tastes; parental control of screen use; changes in young people’s relationship to television according to their social background; and the effects of cultural policies, through the case of France’s pass Culture. I work primarily with quantitative methods, drawing on official statistics and on questionnaire surveys conducted in France and Norway.
+"""
+
+interests_heading = "Research interests"
+interests = [
+  "Sociology of culture",
+  "Social inequality",
+  "Digital sociology",
+  "Social stratification",
+  "Public policy evaluation",
+  "Sociology of youth",
+  "Quantitative methods",
+]
+
+recent_heading = "Recent publications"
+recent_more = "All publications and talks"
+
+
+# ── Research ─────────────────────────────────────────────────────────
+
+[research]
+title = "Research – Abel Aussant"
+description = "Publications, working papers and talks by Abel Aussant on cultural practices, streaming platforms, digital parenting and cultural policy."
+heading = "Research"
+
+thesis_facts = "My doctoral thesis, {fr:*La reproduction des inégalités culturelles à l’ère numérique. Enquêtes sur l’enfance et la jeunesse en France et en Norvège*} (The Reproduction of Cultural Inequalities in the Digital Age: Studies of Childhood and Youth in France and Norway), is supervised by Philippe Coulangeon (CREST, CNRS) and Samuel Coavoux (University of Geneva), and funded by the French Court of Accounts (Cour des comptes)."
+
+articles_heading = "Peer-reviewed articles"
+working_heading = "Working papers"
+reports_heading = "Reports"
+talks_heading = "Conference presentations"
+
+
+# ── Teaching ─────────────────────────────────────────────────────────
+
+[teaching]
+title = "Teaching – Abel Aussant"
+description = "Courses taught by Abel Aussant at Sorbonne Université, Université Paris Cité and ENS-PSL: statistics, quantitative methods, survey research, sociological theory."
+heading = "Teaching"
+
+facts = "Since 2023 I have taught 368 hours (in French {fr:*équivalent TD*}), from first-year undergraduate lectures to master’s-level methods courses."
+
+hours_total = "hours"
+
+[teaching.levels]
+L1 = "Year 1 BA"
+L2 = "Year 2 BA"
+L3 = "Year 3 BA"
+M1 = "Year 1 MA"
+M2 = "Year 2 MA"
+
+[teaching.formats]
+CM = "lectures"
+TD = "tutorials"
+
+
+# ── CV ───────────────────────────────────────────────────────────────
+
+[cv]
+title = "Curriculum vitae – Abel Aussant"
+description = "Curriculum vitae of Abel Aussant: education, academic service, professional experience and skills. PDF versions in English and French."
+heading = "Curriculum vitae"
+
+download_intro = "The full CV is available as a PDF:"
+download_en = "English version"
+download_fr = "French version"
+elsewhere = "Publications and talks are listed under [Research](research), courses under [Teaching](teaching)."
+
+education_heading = "Education"
+service_heading = "Academic service and scientific activities"
+experience_heading = "Professional experience"
+skills_heading = "Skills"

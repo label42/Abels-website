@@ -1,0 +1,133 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Rubriques de la page CV (les publications, communications et cours
+#  viennent de research.toml et teaching.toml)
+#
+#  Chaque entrée : date, title, et details facultatif — en .en et .fr
+# ─────────────────────────────────────────────────────────────────────
+
+# Fichiers PDF proposés au téléchargement (dans static/cv/)
+[pdf]
+en = "cv/abel-aussant-cv-en.pdf"
+fr = "cv/abel-aussant-cv-fr.pdf"
+
+
+# ── Formation ────────────────────────────────────────────────────────
+
+[[education]]
+date.en = "Since 2023"
+date.fr = "Depuis 2023"
+title.en = "PhD in Sociology, Sciences Po (CRIS) & ENSAE (CREST)"
+title.fr = "Doctorat de sociologie, Sciences Po (CRIS) & ENSAE (CREST)"
+details.en = "Thesis: {fr:*La reproduction des inégalités culturelles à l’ère numérique. Enquêtes sur l’enfance et la jeunesse en France et en Norvège*} (The Reproduction of Cultural Inequalities in the Digital Age: Studies of Childhood and Youth in France and Norway), supervised by Philippe Coulangeon (CREST, CNRS) and Samuel Coavoux (University of Geneva). Funded by the French Court of Accounts (Cour des comptes); includes an evaluation of the effects of the pass Culture on young people’s cultural consumption."
+details.fr = "Thèse : *La reproduction des inégalités culturelles à l’ère numérique. Enquêtes sur l’enfance et la jeunesse en France et en Norvège*, sous la direction de Philippe Coulangeon (CREST, CNRS) et Samuel Coavoux (Université de Genève). Financée par la Cour des comptes ; comprend une évaluation des effets du pass Culture sur les consommations culturelles des jeunes."
+
+[[education]]
+date = "2020–2022"
+title.en = "Master’s in Quantitative Social Sciences, École normale supérieure – PSL & EHESS"
+title.fr = "Master Quantifier en sciences sociales, École normale supérieure – PSL & EHESS"
+details.en = "Master’s thesis supervised by Julien Duval (CESSP), on the influence of music streaming platforms on listening tastes and practices, using the 2018 French Cultural Practices Survey."
+details.fr = "Mémoire sous la direction de Julien Duval (CESSP), sur l’influence des plateformes de streaming musical sur les goûts et les pratiques d’écoute, à partir de l’enquête Pratiques culturelles des Français 2018."
+
+[[education]]
+date = "2019–2020"
+title.en = "First year of Master’s in Sociology, EHESS"
+title.fr = "Master 1 de sociologie générale, EHESS"
+
+[[education]]
+date = "2017–2019"
+title.en = "Bachelor’s degree (Licence) in Sociology, Université Paris 8"
+title.fr = "Licence de sociologie, Université Paris 8"
+
+[[education]]
+date = "2015–2017"
+title.en = "Two-year technical degree (DUT) in Computer Science, Université de Nantes"
+title.fr = "DUT informatique, Université de Nantes"
+
+
+# ── Activités scientifiques ──────────────────────────────────────────
+
+[[service]]
+date.en = "Since 2023"
+date.fr = "Depuis 2023"
+title.en = "Board member, RT 14 “Sociology of Arts and Culture”, French Sociological Association (AFS)"
+title.fr = "Membre du bureau du RT 14 « Sociologie des arts et de la culture » de l’Association française de sociologie"
+details.en = "Scientific committee and session organization for the 2025 and 2027 AFS congresses; review and selection of papers for the 2024 joint RT 14 & RT 38 conference on the “ecological transition” in arts and culture."
+details.fr = "Comité scientifique et organisation des sessions du RT aux congrès de l’AFS 2025 et 2027 ; évaluation et sélection des communications du colloque inter-RT 14 & 38 de 2024, « La “transition écologique” dans les arts et la culture »."
+
+[[service]]
+date.en = "August 2025"
+date.fr = "Août 2025"
+title.en = "Reviewer for *Social Forces*"
+title.fr = "Évaluation d’article pour la revue {en:*Social Forces*}"
+
+[[service]]
+date.en = "April–June 2025"
+date.fr = "Avril–juin 2025"
+title.en = "Visiting researcher, University of Bergen (UiB), Norway"
+title.fr = "Séjour de recherche à l’université de Bergen (UiB), Norvège"
+details.en = "Contributed to the design of a survey on the cultural practices of children in the Vestland region. Funded by a research grant from the Centre universitaire de Norvège à Paris."
+details.fr = "Participation à la conception d’une enquête par sondage sur les pratiques culturelles des enfants de la région de Vestland. Séjour financé par une bourse du Centre universitaire de Norvège à Paris."
+
+[[service]]
+date = "2024–2025"
+title.en = "Admissions reviewer, Master’s in Quantitative Social Sciences, ENS-PSL & EHESS"
+title.fr = "Évaluation des dossiers de candidature au master Quantifier en sciences sociales, ENS-PSL & EHESS"
+
+
+# ── Expériences professionnelles ─────────────────────────────────────
+
+[[experience]]
+date.en = "Oct.–Dec. 2022"
+date.fr = "Oct.–déc. 2022"
+title.en = "Statistical analyst, Directorate for Evaluation, Forecasting and Performance (DEPP), French Ministry of National Education"
+title.fr = "Chargé d’études statistiques à la Direction de l’évaluation, de la prospective et de la performance (DEPP), ministère de l’Éducation nationale"
+details.en = "Longitudinal analyses of primary-school pupils’ achievement, within the office for statistical and psychometric studies of student assessments."
+details.fr = "Analyses statistiques de données longitudinales sur l’évolution du niveau des élèves du primaire, au sein du Bureau des études statistiques et psychométriques sur les évaluations des élèves."
+
+[[experience]]
+date.en = "April–Aug. 2022"
+date.fr = "Avril–août 2022"
+title.en = "Research assistant (intern), Center for Research in Economics and Statistics (CREST)"
+title.fr = "Assistant de recherche stagiaire au Centre de recherche en économie et statistique (CREST)"
+details.en = "Implemented a causal identification design to estimate the effect of streaming platforms on the formation of tastes in music and film."
+details.fr = "Mise en œuvre d’un dispositif d’identification causale visant à estimer l’effet des plateformes de streaming sur la formation des goûts en matière de musique et de film."
+
+[[experience]]
+date.en = "July–Oct. 2021"
+date.fr = "Juil.–oct. 2021"
+title.en = "Research assistant (intern), French National Library (BnF)"
+title.fr = "Assistant de recherche stagiaire à la Bibliothèque nationale de France (BnF)"
+details.en = "Qualitative study of amateur science practices, based on fifteen interviews, within the library’s strategy and research office."
+details.fr = "Enquête qualitative sur la pratique des sciences en amateur, à partir de quinze entretiens, au sein de la délégation à la stratégie et à la recherche."
+
+[[experience]]
+date = "2016–2017"
+title.en = "Apprentice software developer, Eurofins Analytics, Nantes"
+title.fr = "Développeur informatique en apprentissage, Eurofins Analytics, Nantes"
+
+
+# ── Compétences ──────────────────────────────────────────────────────
+
+[[skills]]
+label.en = "Statistics"
+label.fr = "Statistique"
+text.en = "Questionnaire design, database construction and cleaning, descriptive analysis, regression models, geometric data analysis, causal identification."
+text.fr = "Conception de questionnaire, construction et nettoyage de bases de données, analyses descriptives, modèles de régression, analyse géométrique des données, identification causale."
+
+[[skills]]
+label.en = "Qualitative methods"
+label.fr = "Méthodes qualitatives"
+text.en = "Interview protocol design, interviewing, computer-assisted text analysis."
+text.fr = "Conception de protocole d’entretien, conduite d’entretien, analyse textuelle assistée par ordinateur."
+
+[[skills]]
+label.en = "Programming"
+label.fr = "Informatique"
+text.en = "R, SQL, Java, Bash. Agentic development workflows (Claude Code, Google Antigravity)."
+text.fr = "R, SQL, Java, Bash. Développement agentique (Claude Code, Google Antigravity)."
+
+[[skills]]
+label.en = "Languages"
+label.fr = "Langues"
+text.en = "French (native), English (C1)."
+text.fr = "Français (langue maternelle), anglais (C1)."

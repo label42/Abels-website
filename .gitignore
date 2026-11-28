@@ -1,0 +1,17 @@
+# Site généré (reconstruit par build.py et par GitHub à chaque push)
+_site/
+
+# Sources locales du CV (ODT, anciens gabarits — seuls les PDF de static/cv/ sont publiés)
+# La barre initiale limite la règle au dossier CV/ de la racine : sans elle, sous Windows
+# (noms insensibles à la casse), elle exclurait aussi static/cv/ et ses PDF.
+/CV/
+
+# Fichiers locaux
+.claude/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.~lock.*

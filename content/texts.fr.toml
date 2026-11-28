@@ -1,0 +1,120 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Textes français
+#
+#  Mise en forme possible dans tous les textes :
+#    *italique*   **gras**   [texte du lien](https://adresse)
+#  Une ligne vide sépare deux paragraphes.
+#  Les espaces insécables devant : ; ? ! et à l'intérieur des « guillemets »
+#  sont ajoutées automatiquement.
+# ─────────────────────────────────────────────────────────────────────
+
+[nav]
+home = "À propos"
+research = "Recherche"
+teaching = "Enseignement"
+cv = "CV"
+
+[ui]
+skip = "Aller au contenu"
+other_language = "English"
+portrait_alt = "Portrait d’Abel Aussant"
+updated = "Dernière mise à jour"
+abstract = "Résumé"
+with = "avec"
+working_paper = "Article en cours"
+report = "Rapport"
+not_found_title = "Page introuvable"
+not_found_text = "Cette page n’existe pas, ou plus."
+not_found_link = "Retour à l’accueil"
+
+
+# ── À propos (page d'accueil) ────────────────────────────────────────
+
+[home]
+# Titre de l'onglet et des résultats Google : le nom en premier.
+title = "Abel Aussant – Sociologue, Sciences Po (CRIS) & CREST"
+description = "Abel Aussant, sociologue, doctorant à Sciences Po (CRIS) et au CREST. Recherches sur les pratiques culturelles à l’ère numérique : streaming, parentalité, pass Culture."
+
+role = "Doctorant en sociologie"
+# Une ligne par laboratoire : nom complet (sigle), école.
+role_where = [
+  "Centre de recherche sur les inégalités sociales (CRIS), Sciences Po",
+  "Centre de recherche en économie et statistique (CREST), ENSAE",
+]
+
+# Phrase d'ouverture, en plus grand.
+lead = "Je suis doctorant en sociologie au CRIS (Sciences Po) et au CREST (ENSAE), et ATER au département de sociologie de Sorbonne Université."
+
+bio = """
+Mes recherches portent sur la reproduction des inégalités culturelles à l’ère numérique. Je cherche à comprendre comment ces inégalités se maintiennent dans le contexte de la diffusion des technologies numériques. J’ai abordé cette question à travers plusieurs objets : l’effet des plateformes de streaming sur la diversité des goûts ; les pratiques parentales de contrôle des écrans ; les transformations du rapport des jeunes à la télévision selon leur origine sociale ; les effets des politiques culturelles, avec le cas du pass Culture. Je travaille essentiellement à partir de méthodes quantitatives, sur des données de la statistique publique et des enquêtes par questionnaire menées en France et en Norvège.
+"""
+
+interests_heading = "Thèmes de recherche"
+interests = [
+  "Sociologie de la culture",
+  "Sociologie des inégalités",
+  "Sociologie du numérique",
+  "Stratification sociale",
+  "Évaluation des politiques publiques",
+  "Sociologie de la jeunesse",
+  "Méthodes quantitatives",
+]
+
+recent_heading = "Publications récentes"
+recent_more = "Toutes les publications et communications"
+
+
+# ── Recherche ────────────────────────────────────────────────────────
+
+[research]
+title = "Recherche – Abel Aussant"
+description = "Publications, articles en cours et communications d’Abel Aussant : pratiques culturelles, plateformes de streaming, parentalité numérique, politiques culturelles."
+heading = "Recherche"
+
+thesis_facts = "Ma thèse, *La reproduction des inégalités culturelles à l’ère numérique. Enquêtes sur l’enfance et la jeunesse en France et en Norvège*, est dirigée par Philippe Coulangeon (CREST, CNRS) et Samuel Coavoux (Université de Genève), et financée par la Cour des comptes."
+
+articles_heading = "Articles dans des revues à comité de lecture"
+working_heading = "Articles en cours"
+reports_heading = "Rapports"
+talks_heading = "Communications"
+
+
+# ── Enseignement ─────────────────────────────────────────────────────
+
+[teaching]
+title = "Enseignement – Abel Aussant"
+description = "Cours donnés par Abel Aussant à Sorbonne Université, à l’Université Paris Cité et à l’ENS-PSL : statistiques, méthodes quantitatives, enquête, théorie sociologique."
+heading = "Enseignement"
+
+facts = "Depuis 2023, j’ai enseigné 368 heures équivalent TD, des cours magistraux de première année de licence aux enseignements de méthodes en master."
+
+hours_total = "heures équivalent TD"
+
+[teaching.levels]
+L1 = "L1"
+L2 = "L2"
+L3 = "L3"
+M1 = "M1"
+M2 = "M2"
+
+[teaching.formats]
+CM = "CM"
+TD = "TD"
+
+
+# ── CV ───────────────────────────────────────────────────────────────
+
+[cv]
+title = "Curriculum vitæ – Abel Aussant"
+description = "Curriculum vitæ d’Abel Aussant : formation, activités scientifiques, expériences professionnelles et compétences. PDF en français et en anglais."
+heading = "Curriculum vitæ"
+
+download_intro = "Le CV complet est disponible en PDF :"
+download_en = "version anglaise"
+download_fr = "version française"
+elsewhere = "Les publications et communications figurent à la page [Recherche](research), les cours à la page [Enseignement](teaching)."
+
+education_heading = "Formation"
+service_heading = "Activités scientifiques et responsabilités académiques"
+experience_heading = "Expériences professionnelles"
+skills_heading = "Compétences"

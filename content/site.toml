@@ -1,0 +1,82 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Réglages généraux du site
+# ─────────────────────────────────────────────────────────────────────
+
+# Adresse publique du site, sans barre oblique finale.
+# À changer ici (et nulle part ailleurs) le jour où le site passe sur un nom
+# de domaine personnel : les liens canoniques, le sitemap et les balises
+# hreflang en découlent.
+base_url = "https://abelaussant.com"
+
+# Tant que `draft = true`, chaque page demande aux moteurs de recherche de ne
+# PAS l'indexer (pour que Google n'enregistre pas du lorem ipsum).
+# ⚠ À passer à `false` une fois les textes rédigés, sinon le site restera
+# invisible dans Google.
+draft = true
+
+# Code fourni par Google Search Console (méthode « balise HTML »), seulement la
+# valeur de l'attribut content. Laisser vide tant que ce n'est pas fait.
+google_site_verification = ""
+
+
+[person]
+name = "Abel Aussant"
+given_name = "Abel"
+family_name = "Aussant"
+email = "abel.aussant@sciencespo.fr"
+portrait = "img/abel-aussant.jpg"
+portrait_width = 487
+portrait_height = 636
+
+
+# ── Rattachements (affichés sous le portrait, et transmis à Google) ───
+
+[[affiliations]]
+name.en = "Sciences Po, Centre for Research on Social Inequalities (CRIS)"
+name.fr = "Sciences Po, Centre de recherche sur les inégalités sociales (CRIS)"
+short = "CRIS – Sciences Po"
+url = "https://www.sciencespo.fr/cris/"
+
+[[affiliations]]
+name.en = "CREST, ENSAE – Institut Polytechnique de Paris"
+name.fr = "CREST, ENSAE – Institut Polytechnique de Paris"
+short = "CREST – ENSAE"
+url = "https://crest.science/"
+
+[[affiliations]]
+name.en = "Sorbonne Université, Department of Sociology"
+name.fr = "Sorbonne Université, département de sociologie"
+short = "Sorbonne Université"
+url = "https://www.sorbonne-universite.fr/"
+
+
+# ── Profils en ligne ──────────────────────────────────────────────────
+# Chaque profil apparaît sous le portrait ET est déclaré à Google comme
+# « même personne » (sameAs), ce qui aide le référencement sur le nom.
+# Pour en ajouter un, décommenter un bloc et renseigner l'adresse.
+
+[[profiles]]
+label.en = "Sciences Po profile"
+label.fr = "Page Sciences Po"
+url.en = "https://www.sciencespo.fr/cris/en/directory/aussant-abel/"
+url.fr = "https://www.sciencespo.fr/cris/fr/annuaire/aussant-abel/"
+
+# [[profiles]]
+# label.en = "Google Scholar"
+# label.fr = "Google Scholar"
+# url = "https://scholar.google.com/citations?user=…"
+
+# [[profiles]]
+# label.en = "ORCID"
+# label.fr = "ORCID"
+# url = "https://orcid.org/0000-0000-0000-0000"
+
+# [[profiles]]
+# label.en = "Bluesky"
+# label.fr = "Bluesky"
+# url = "https://bsky.app/profile/…"
+
+# [[profiles]]
+# label.en = "GitHub"
+# label.fr = "GitHub"
+# url = "https://github.com/…"

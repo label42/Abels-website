@@ -1,0 +1,165 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Publications et communications
+#
+#  Une entrée = un bloc. L'ordre du fichier est l'ordre d'affichage.
+#  Champs d'une publication :
+#    kind      "article" | "working" | "report"
+#    year      année
+#    title     titre (tel quel dans les deux langues)
+#    lang      langue du titre si ce n'est pas l'anglais ("fr")
+#    coauthors liste des coauteurs (facultatif)
+#    venue     revue ou éditeur, affiché en italique (facultatif)
+#    note      mention libre, .en / .fr (facultatif)
+#    url       lien principal, porté par le titre (facultatif)
+#    links     liens secondaires : label.en / label.fr / url
+#    abstract  résumé dépliable (facultatif) : un seul texte, dans la langue de la
+#              publication, ou une version par langue avec .en / .fr
+#    featured  true → reprise sur la page d'accueil
+# ─────────────────────────────────────────────────────────────────────
+
+[[publications]]
+kind = "article"
+year = 2026
+title = "What Do Culture Vouchers Really Buy? Evidence from France’s ‘pass Culture’ Policy Uses"
+venue = "Poetics"
+url = "https://doi.org/10.1016/j.poetic.2026.102124"
+featured = true
+# Résumé publié par la revue (article en libre accès, licence CC BY 4.0)
+abstract = "Over the last decade, states throughout Europe have begun implementing universal culture vouchers for young adults to boost cultural participation. Little is known about the effects of these large-scale subsidies, specifically whether they are an effective means of widening participation. This article addresses this question by looking at the French ‘pass Culture’, a €300 stipend for cultural consumption offered to all 18-year-olds since 2021. This study examines whether the intensity of voucher use is associated with higher cultural participation, and whether this association varies across cultural practices. The empirical investigation relies on the statistical analysis of a large-scale survey (N = 5,010) of young people aged 18 to 21 that documents both cultural participation and ‘pass Culture’ use. While the voucher is not associated with participation in institutional highbrow cultural activities like museum visits, theater, or opera attendance, it is positively correlated with engagement in commercial popular culture consumption, including cinema and comic book reading. This is consistent with the view that financial barriers are not the primary obstacle to consumption in cultural capital-intensive activities. However, financial constraints do appear to be associated with non-participation in popular cultural life. The article then discusses the theoretical implications of these findings for our understanding of the relationship between cultural consumption, cultural policies, and social inequalities."
+
+  [[publications.links]]
+  label.en = "DOI"
+  label.fr = "DOI"
+  url = "https://doi.org/10.1016/j.poetic.2026.102124"
+
+[[publications]]
+kind = "article"
+year = 2025
+title = "Streaming Platforms, Filter Bubbles, and Cultural Inequalities. How Online Services Increase Consumption Diversity"
+coauthors = ["Samuel Coavoux"]
+venue = "Sociological Science"
+url = "https://doi.org/10.15195/v12.a24"
+featured = true
+# Résumé publié par la revue (article en libre accès, licence CC BY 4.0)
+abstract = "Do digital technologies affect diversity in cultural tastes? Digital sociologists have warned of “filter bubbles,” whereas sociologists of culture have shown that diversity in consumption is valued as a marker of upper-middle-class status. We estimate the effect of using streaming platforms on the diversity of cultural consumption using a matching technique applied to 2018 survey data from France. We find a statistically significant positive effect of using streaming platforms on the diversity of cultural consumption as well as on cosmopolitanism, on three domains, music, movies, and TV shows. The magnitude of this effect is much higher for TV shows. The study brings new evidence against the filter bubble thesis; it shows that platforms do reinforce cultural inequalities by increasing the social gap in consumption diversity. It further suggests that the effect of technology on cultural consumption might mainly operate through its impact on cultural markets rather than changes in cultural experience."
+
+  [[publications.links]]
+  label.en = "DOI"
+  label.fr = "DOI"
+  url = "https://doi.org/10.15195/v12.a24"
+
+[[publications]]
+kind = "working"
+year = 2026
+title = "Unequal Parenting across Childhood: How Class Differences in Parental Control of Screen Use Reverse with the Child’s Age"
+coauthors = ["Andreas Roaldsnes"]
+url = "https://doi.org/10.31235/osf.io/e7qv5_v2"
+featured = true
+
+  [[publications.links]]
+  label.en = "Preprint (SocArXiv)"
+  label.fr = "Prépublication (SocArXiv)"
+  url = "https://doi.org/10.31235/osf.io/e7qv5_v2"
+
+[[publications]]
+kind = "working"
+year = 2026
+title = "Flux et programme, une double mise à distance : les conditions de possibilité sociotechniques d’une légitimation de la télévision"
+lang = "fr"
+note.en = "Working draft available upon request."
+note.fr = "Version de travail disponible sur demande."
+
+[[publications]]
+kind = "report"
+year = 2024
+title = "Premier bilan du pass Culture"
+lang = "fr"
+note.en = "Public report for the French Court of Accounts (Cour des comptes)."
+note.fr = "Rapport public, pour la Cour des comptes."
+url = "https://www.ccomptes.fr/fr/publications/premier-bilan-du-pass-culture"
+
+  [[publications.links]]
+  label.en = "Full report"
+  label.fr = "Rapport complet"
+  url = "https://www.ccomptes.fr/fr/publications/premier-bilan-du-pass-culture"
+
+
+# ─────────────────────────────────────────────────────────────────────
+#  Communications : un titre, coauthors (facultatif), puis une ou plusieurs présentations.
+#  date au format AAAA-MM-JJ (affichée dans la langue de la page).
+# ─────────────────────────────────────────────────────────────────────
+
+[[talks]]
+title = "Parenting practices in the digital age: An omitted interaction between children’s age and social position"
+coauthors = ["Andreas Roaldsnes"]
+
+  [[talks.events]]
+  date = 2026-04-23
+  venue = "British Journal of Sociology Conference"
+  city.en = "London"
+  city.fr = "Londres"
+
+  [[talks.events]]
+  date = 2026-04-10
+  venue = "British Sociological Association 75th Annual International Conference"
+  city = "Manchester"
+
+[[talks]]
+title = "The Role of Financial Constraints in Cultural Consumption Inequalities: Evidence from France’s ‘pass Culture’ Policy Effects"
+
+  [[talks.events]]
+  date = 2025-04-15
+  venue = "Political Studies Association 75th Annual International Conference"
+  city = "Birmingham"
+
+[[talks]]
+title = "Des nouvelles cultures de classe à l’ère numérique. La stratification sociale des technologies d’accès à l’audiovisuel chez les jeunes"
+lang = "fr"
+
+  [[talks.events]]
+  date = 2025-01-23
+  venue.en = "DEPS Seminar, French Ministry of Culture"
+  venue.fr = "Séminaire du DEPS, ministère de la Culture"
+  city = "Paris"
+
+  [[talks.events]]
+  date = 2024-11-15
+  venue.en = "CRIS Scientific Seminar, Sciences Po"
+  venue.fr = "Séminaire scientifique du CRIS, Sciences Po"
+  city = "Paris"
+
+  [[talks.events]]
+  date = 2024-05-22
+  venue.en = "CREST Socioday"
+  venue.fr = "Socioday du CREST"
+  city = "Paris"
+
+[[talks]]
+title = "The effect of streaming platforms on the diversity of cultural consumptions"
+coauthors = ["Samuel Coavoux"]
+
+  [[talks.events]]
+  date = 2023-09-19
+  venue = "European Consortium for Sociological Research (ECSR) Annual Conference"
+  city = "Prague"
+
+  [[talks.events]]
+  date = 2023-08-28
+  venue = "European Sociological Association midterm meeting, RN5 Sociology of Consumption"
+  city = "Paris"
+
+  [[talks.events]]
+  date = 2023-07-07
+  venue.en = "10th Congress of the French Sociological Association (AFS), RT 11 & RT 14"
+  venue.fr = "10e Congrès de l’AFS, RT 11 Sociologie de la consommation et du numérique et RT 14 Sociologie des arts et de la culture"
+  city = "Lyon"
+
+[[talks]]
+title = "Un désir de vérité hors champ. Sociologie d’une *libido sciendi* amateur"
+lang = "fr"
+
+  [[talks.events]]
+  date = 2023-07-05
+  venue.en = "10th Congress of the French Sociological Association (AFS), RT 29 Science and Technology in Society"
+  venue.fr = "10e Congrès de l’AFS, RT 29 Sciences et techniques en société"
+  city = "Lyon"

@@ -1,0 +1,450 @@
+/* Site d'Abel Aussant.
+
+   Une seule famille de caractères (EB Garamond, romain et italique), du
+   blanc, un bleu, et un filet qui encadre la page.
+
+   Toutes les pages partagent le même axe vertical : à gauche une colonne de
+   marge (portrait, dates, nom), à droite le texte. */
+
+/* EB Garamond (Georg Duffner, Octavio Pardo), licence SIL OFL : static/fonts/OFL.txt.
+   Police variable, graisses 400 à 700. Les fichiers « ext » (lettres d'Europe
+   centrale, etc.) ne sont téléchargés que si une page en a besoin. */
+
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/eb-garamond-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/eb-garamond-latin-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/eb-garamond-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "EB Garamond";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/eb-garamond-latin-ext-italic.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --blue: #2137a0;
+  --ink: #16181c;
+  --soft: #41444b;
+  --grey: #5c6068;
+  --paper: #fff;
+
+  --inset: 14px;                 /* distance du filet au bord de la fenêtre */
+  --margin-col: 15.5rem;         /* colonne de marge */
+  --gutter: 3.25rem;
+  --axis: calc(var(--margin-col) + var(--gutter));
+  --date-gap: 1.6rem;            /* entre une date et son entrée */
+  --measure: 33em;
+
+  --serif: "EB Garamond", Garamond, "Adobe Garamond Pro", "Iowan Old Style",
+           "Palatino Linotype", Palatino, Georgia, serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+  scroll-padding-top: calc(var(--inset) + 1.5rem);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.25rem; /* le Garamond a un petit œil : 20 px se lisent comme 17 */
+  line-height: 1.45;
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+}
+
+::selection { background: var(--blue); color: #fff; }
+
+a {
+  color: var(--blue);
+  text-decoration-thickness: .045em;
+  text-underline-offset: .2em;
+}
+a:hover { text-decoration-thickness: .09em; }
+
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
+main:focus { outline: none; }
+
+.skip { position: absolute; left: -999rem; }
+.skip:focus {
+  left: calc(var(--inset) + 1rem);
+  top: calc(var(--inset) + 1rem);
+  z-index: 20;
+  padding: .35rem .75rem;
+  border: 1px solid var(--blue);
+  background: var(--paper);
+}
+
+
+/* ── Le cadre ─────────────────────────────────────────────────────── */
+/* Un filet fixe à quelques pixels du bord ; la marge blanche qui l'entoure
+   (l'ombre portée) masque le texte qui défile derrière. */
+
+.frame {
+  position: fixed;
+  inset: var(--inset);
+  z-index: 10;
+  border: 1px solid var(--blue);
+  box-shadow: 0 0 0 var(--inset) var(--paper);
+  pointer-events: none;
+}
+
+.sheet {
+  display: flex;
+  flex-direction: column;
+  max-width: 72rem;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: calc(var(--inset) + 2rem) clamp(1.9rem, 6.5vw, 5rem) calc(var(--inset) + 1.6rem);
+}
+
+main { flex: 1; }
+
+
+/* ── En-tête ──────────────────────────────────────────────────────── */
+
+.masthead {
+  display: grid;
+  grid-template-columns: var(--axis) minmax(0, 1fr);
+  align-items: baseline;
+  margin-bottom: clamp(2.75rem, 9vh, 5.25rem);
+}
+
+.masthead__name a {
+  color: var(--blue);
+  font-size: .95rem;
+  font-weight: 500;
+  letter-spacing: .17em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.masthead__nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .2rem 1.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Intitulés en capitales : réduites, espacées et un peu engraissées pour
+   garder le gris du texte courant (rôle des petites capitales). */
+.masthead__nav li:not(.masthead__lang),
+h2,
+.entry__more > a,
+.entry__abstract summary {
+  font-weight: 500;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+
+.masthead__nav li:not(.masthead__lang) { font-size: .88rem; }
+
+.masthead__nav a {
+  display: inline-block;
+  padding: .2rem 0 .14rem;
+  color: inherit;
+  text-decoration: none;
+}
+.masthead__nav a:hover { color: var(--blue); }
+.masthead__nav a[aria-current="page"] {
+  border-bottom: 1px solid var(--blue);
+  color: var(--blue);
+}
+
+.masthead__lang {
+  margin-left: auto;
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+
+/* ── Titres ───────────────────────────────────────────────────────── */
+
+h1 {
+  margin: 0;
+  color: var(--blue);
+  font-size: clamp(2.6rem, 7.5vw, 3.9rem);
+  font-weight: 400;
+  letter-spacing: -.012em;
+  line-height: 1.02;
+}
+
+h2 {
+  margin: 0 0 .5rem;
+  color: var(--blue);
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+/* Pages intérieures : tout ce qui n'est pas une entrée datée part de l'axe. */
+main > h1,
+main > .prose,
+.section > h2,
+.section__note,
+.colophon { margin-left: var(--axis); }
+
+
+/* ── Texte courant ────────────────────────────────────────────────── */
+
+.prose { max-width: var(--measure); }
+.prose p { margin: 0 0 .9em; hyphens: auto; }
+.prose p:last-child { margin-bottom: 0; }
+
+.prose--intro { margin-top: 1.5rem; }
+.prose--intro p:first-child,
+.lead { font-size: 1.2em; line-height: 1.36; }
+
+
+/* ── Accueil ──────────────────────────────────────────────────────── */
+
+.home {
+  display: grid;
+  grid-template-columns: var(--margin-col) minmax(0, 1fr);
+  column-gap: var(--gutter);
+  align-items: start;
+}
+
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: .5rem;
+  filter: grayscale(1) contrast(1.05);
+}
+
+.contact {
+  margin: 1.1rem 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.05rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.contact--affiliations { color: var(--grey); }
+.contact--affiliations a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(92, 96, 104, .38);
+}
+.contact--affiliations a:hover { color: var(--blue); text-decoration-color: currentColor; }
+
+.role {
+  margin: .75rem 0 2.1rem;
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.role__where { display: block; margin-top: .2rem; font-size: .86em; line-height: 1.35; }
+
+.home__block { max-width: var(--measure); margin-top: 2.3rem; }
+
+.interests { margin: 0; padding: 0; list-style: none; }
+.interests li { display: inline; }
+.interests li:not(:last-child)::after { content: "\00a0·"; color: var(--blue); }
+
+.more { margin: .7rem 0 0; font-style: italic; }
+
+
+/* ── Rubriques et entrées datées ──────────────────────────────────── */
+
+.section { margin-top: 3.1rem; }
+.section__note { margin-top: -.3rem; margin-bottom: .5rem; color: var(--grey); font-size: 1.05rem; }
+
+.entries { margin: 0; padding: 0; list-style: none; }
+
+.entry {
+  display: grid;
+  grid-template-columns: calc(var(--axis) - var(--date-gap)) minmax(0, 1fr);
+  column-gap: var(--date-gap);
+  padding: .6rem 0;
+}
+
+.entry__date { color: var(--grey); text-align: right; }
+.entry__body { max-width: 36em; overflow-wrap: anywhere; }
+.entry__body > p:first-child { margin-top: 0; }
+
+.entry__title { margin: 0; }
+.entry__title a {
+  text-decoration: underline;
+  text-decoration-color: rgba(33, 55, 160, .35);
+}
+.entry__title a:hover {
+  text-decoration-color: currentColor;
+  text-decoration-thickness: .08em;
+}
+
+.entry__aside { color: var(--grey); font-size: 1.05rem; white-space: nowrap; }
+.entry__aside::before { content: "– "; }
+
+.entry__meta,
+.entry__details,
+.entry__events,
+.entry__abstract p {
+  margin: .12rem 0 0;
+  color: var(--soft);
+  font-size: 1.08rem;
+  line-height: 1.42;
+}
+
+.entry__meta cite { font-style: italic; }
+
+.entry__events { padding: 0; list-style: none; }
+.entry__events li { margin-top: .12rem; }
+.entry__when { color: var(--grey); white-space: nowrap; }
+.entry__when::before { content: " – "; }
+
+.entry__more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 1.3rem;
+  margin-top: .15rem;
+  font-size: 1.08rem;
+}
+.entry__more > a,
+.entry__abstract summary {
+  display: inline-block;
+  padding: .22rem 0;
+  font-size: .78em;
+}
+.entry__more > a { color: var(--soft); }
+.entry__more > a:hover { color: var(--blue); }
+.entry__abstract { flex: 1 0 100%; }
+.entry__abstract summary {
+  width: fit-content;
+  color: var(--soft);
+  cursor: pointer;
+  list-style: none;
+}
+.entry__abstract summary:hover { color: var(--blue); }
+.entry__abstract summary::-webkit-details-marker { display: none; }
+.entry__abstract summary::before { content: "+\00a0"; }
+.entry__abstract[open] summary::before { content: "–\00a0"; }
+.entry__abstract p { margin: .25rem 0 .4rem; hyphens: auto; }
+
+/* Version courte, sans colonne de dates (accueil) */
+.entry--compact { display: block; padding: .42rem 0; }
+
+.downloads a { white-space: nowrap; }
+
+
+/* ── Pied de page ─────────────────────────────────────────────────── */
+
+.colophon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .1rem 2.2rem;
+  margin-top: 4.5rem;
+  color: var(--grey);
+  font-size: 1rem;
+}
+.colophon p { margin: 0; }
+
+
+/* ── Écrans moyens : la marge se resserre ─────────────────────────── */
+
+@media (max-width: 64rem) {
+  :root { --margin-col: 12rem; --gutter: 2.5rem; }
+}
+
+@media (max-width: 54rem) {
+  :root { --margin-col: 10.75rem; --gutter: 1.75rem; --date-gap: 1.25rem; }
+}
+
+
+/* ── Petits écrans : une seule colonne ────────────────────────────── */
+
+@media (max-width: 44rem) {
+  :root { --inset: 8px; --margin-col: 0rem; --gutter: 0rem; --date-gap: .9rem; }
+
+  body { font-size: 1.17rem; }
+
+  .sheet { padding-inline: clamp(1.25rem, 6vw, 2.5rem); }
+
+  /* nom à gauche et langue à droite sur la première ligne, menu en dessous */
+  .masthead { position: relative; grid-template-columns: minmax(0, 1fr); row-gap: .55rem; }
+  .masthead__name { min-height: 1.45em; padding-right: 5rem; }
+  .masthead__nav ul { gap: .15rem .9rem; }
+  .masthead__nav li:not(.masthead__lang) { letter-spacing: .1em; }
+  .masthead__lang { position: absolute; top: 0; right: 0; }
+
+  /* sur l'accueil, pas de nom en haut : la langue reste dans la barre de menu */
+  .page-home .masthead { row-gap: 0; }
+  .page-home .masthead__name { display: none; }
+  .page-home .masthead__lang { position: static; margin-left: auto; }
+
+  /* nom, puis portrait et coordonnées, puis texte */
+  .home { grid-template-columns: minmax(0, 1fr); }
+  .home__text { display: contents; }
+  .home__text > h1 { order: 1; }
+  .home__text > .role { order: 2; margin-bottom: 1.6rem; }
+  .home__text > .prose { order: 4; }
+  .home__text > .home__block { order: 5; }
+  .home__aside {
+    display: grid;
+    grid-template-columns: clamp(5.5rem, 26vw, 7.5rem) minmax(0, 1fr);
+    column-gap: 1rem;
+    align-content: end;
+    order: 3;
+    margin-bottom: 1.9rem;
+  }
+  .home__aside .portrait { grid-row: span 2; margin-top: 0; }
+  .contact { margin: 0; align-self: end; font-size: .98rem; }
+  .contact a { display: inline-block; padding: .15rem 0; }
+  .contact--affiliations { align-self: start; margin-top: .35rem; }
+
+  /* dates au-dessus de l'entrée… */
+  .entry { grid-template-columns: minmax(0, 1fr); }
+  .entry__date { font-size: 1.02rem; text-align: left; }
+  .entries--labels .entry__date { color: var(--ink); font-weight: 500; margin-bottom: .1rem; }
+  /* …sauf les simples années, qui restent en marge */
+  .entries--years .entry { grid-template-columns: minmax(3.2rem, max-content) minmax(0, 1fr); }
+  .entries--years .entry__date { font-size: inherit; }
+}
+
+
+/* ── Impression ───────────────────────────────────────────────────── */
+
+@media print {
+  :root { --margin-col: 9.5rem; --gutter: 1.5rem; --date-gap: 1rem; }
+  .frame, .masthead__nav, .skip, .entry__more { display: none; }
+  .page-home .masthead { display: none; }
+  .masthead { margin-bottom: 1.5rem; }
+  .sheet { min-height: 0; max-width: none; padding: 0; }
+  body { font-size: 11pt; }
+  a { color: inherit; text-decoration: none; }
+  .entry { break-inside: avoid; }
+}

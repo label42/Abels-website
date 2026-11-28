@@ -1,0 +1,110 @@
+# ─────────────────────────────────────────────────────────────────────
+#  Enseignements, regroupés par établissement (du plus récent au plus ancien)
+#
+#  level   L1, L2, L3, M1, M2  (libellés anglais dans texts.en.toml)
+#  format  CM ou TD
+#  hours   texte libre : "20 h", "2 × 26 h"…
+# ─────────────────────────────────────────────────────────────────────
+
+[[groups]]
+institution.en = "Sorbonne Université, Department of Sociology"
+institution.fr = "Sorbonne Université, département de sociologie"
+period = "2026–2027"
+role.en = "Temporary teaching and research fellow (ATER)"
+role.fr = "ATER"
+hours = 192
+
+  [[groups.courses]]
+  title.en = "Sociological Tradition 2"
+  title.fr = "Tradition sociologique 2"
+  level = "L1"
+  format = "CM"
+  hours = "20 h"
+  description.en = "The thought of the founders of sociology: Durkheim, Weber, Simmel."
+  description.fr = "La pensée des fondateurs de la sociologie : Durkheim, Weber, Simmel."
+
+  [[groups.courses]]
+  title.en = "Sociological Tradition 1"
+  title.fr = "Tradition sociologique 1"
+  level = "L1"
+  format = "TD"
+  hours = "20 h"
+  description.en = "Close reading of the precursors of sociology: Comte, Marx, Tocqueville."
+  description.fr = "Étude de textes des précurseurs de la sociologie : Comte, Marx, Tocqueville."
+
+  [[groups.courses]]
+  title.en = "Statistics 1"
+  title.fr = "Statistique 1"
+  level = "L1"
+  format = "CM"
+  hours = "13 h"
+  description.en = "Statistical reasoning in sociology."
+  description.fr = "Le raisonnement statistique en sociologie."
+
+  [[groups.courses]]
+  title.en = "Statistics 1"
+  title.fr = "Statistique 1"
+  level = "L1"
+  format = "TD"
+  hours = "20 h"
+  description.en = "Introduction to descriptive statistics."
+  description.fr = "Introduction aux statistiques descriptives."
+
+  [[groups.courses]]
+  title.en = "Statistics 3"
+  title.fr = "Statistique 3"
+  level = "L3"
+  format = "TD"
+  hours = "2 × 26 h"
+  description.en = "Regression and geometric data analysis (PCA, MCA) applied to survey data."
+  description.fr = "Régression et analyse géométrique des données (ACP, ACM) appliquées à des données d’enquête."
+
+  [[groups.courses]]
+  title.en = "Sociological Fieldwork 2"
+  title.fr = "Enquête sociologique 2"
+  level = "L3"
+  format = "TD"
+  hours = "2 × 26 h"
+  description.en = "Research workshop leading to a research article, combining qualitative and quantitative methods."
+  description.fr = "Atelier de recherche visant la réalisation d’un article à partir de méthodes qualitatives et quantitatives."
+
+
+[[groups]]
+institution.en = "Université Paris Cité, BA in Social Sciences"
+institution.fr = "Université Paris Cité, licence de sciences sociales"
+period = "2025–2026"
+hours = 48
+
+  [[groups.courses]]
+  title.en = "Quantitative Data Analysis 1 & 2"
+  title.fr = "Analyse quantitative des données 1 & 2"
+  level = "L3"
+  format = "TD"
+  hours = "2 × 24 h"
+  description.en = "Statistical reasoning in sociology, in theory and in practice; students write a four-page research brief."
+  description.fr = "Le raisonnement statistique en sociologie, en théorie et en pratique ; réalisation d’un « quatre pages »."
+
+
+[[groups]]
+institution.en = "École normale supérieure – PSL, Master’s in Quantitative Social Sciences"
+institution.fr = "École normale supérieure – PSL, master Quantifier en sciences sociales"
+period = "2023–2025"
+hours = 128
+
+  [[groups.courses]]
+  title.en = "Data Management with R"
+  title.fr = "Data management avec R"
+  level = "M1"
+  format = "CM"
+  hours = "2 × 22 h"
+  description.en = "Programming with R for the social sciences."
+  description.fr = "La programmation avec R pour les sciences sociales."
+
+  [[groups.courses]]
+  title.en = "Survey Design and Analysis"
+  title.fr = "Enquête par questionnaires"
+  level = "M2"
+  format = "TD"
+  hours = "2 × 20 h"
+  description.en = "Running a questionnaire survey from start to finish: design, fieldwork, analysis and the writing of a research article."
+  description.fr = "La réalisation d’une enquête par questionnaire, de la conception du questionnaire à son exploitation pour écrire un article de recherche."
