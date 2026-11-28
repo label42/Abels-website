@@ -8,11 +8,10 @@
 # hreflang en découlent.
 base_url = "https://abelaussant.com"
 
-# Tant que `draft = true`, chaque page demande aux moteurs de recherche de ne
-# PAS l'indexer (pour que Google n'enregistre pas du lorem ipsum).
-# ⚠ À passer à `false` une fois les textes rédigés, sinon le site restera
-# invisible dans Google.
-draft = true
+# Avec `draft = true`, chaque page demande aux moteurs de recherche de ne PAS
+# l'indexer : à réserver aux périodes où le site contient du texte provisoire.
+# ⚠ Tant que la valeur est `true`, le site reste invisible dans Google.
+draft = false
 
 # Code fourni par Google Search Console (méthode « balise HTML »), seulement la
 # valeur de l'attribut content. Laisser vide tant que ce n'est pas fait.
