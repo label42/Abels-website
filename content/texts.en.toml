@@ -30,8 +30,8 @@ not_found_link = "Back to the home page"
 
 [home]
 # Titre de l'onglet et des résultats Google : le nom en premier.
-title = "Abel Aussant – Sociologist, Sciences Po (CRIS) & CREST"
-description = "Abel Aussant, sociologist, PhD candidate at Sciences Po (CRIS) and CREST. Research on cultural practices in the digital age: streaming, parenting, pass Culture."
+title = "Abel Aussant – Sociologist, CRIS (Sciences Po) & CREST (ENSAE)"
+description = "Abel Aussant, sociologist, PhD candidate at CRIS (Sciences Po) and CREST (ENSAE). Research on the reproduction of cultural inequalities in the digital age."
 
 role = "PhD candidate in sociology"
 # Une ligne par laboratoire : nom complet (sigle), école.
